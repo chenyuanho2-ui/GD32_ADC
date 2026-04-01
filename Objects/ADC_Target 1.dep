@@ -1,0 +1,873 @@
+Dependencies for Project 'ADC', Target 'Target 1': (DO NOT MODIFY !)
+F (.\source\gd32f10x_it.c)(0x6985DDB1)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_it.o --depend .\objects\gd32f10x_it.d)
+I (.\Inc\gd32f10x_it.h)(0x6985DDB1)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+I (.\Inc\systick.h)(0x6985DDB1)
+F (.\source\main.c)(0x69CCE53A)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\main.o --depend .\objects\main.d)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+I (.\Inc\systick.h)(0x6985DDB1)
+I (D:\keil5\ARM\ARMCC\include\stdio.h)(0x588B8344)
+I (.\Inc\gd32f10x_eval.h)(0x6985DDDC)
+F (.\source\systick.c)(0x6985DDB1)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\systick.o --depend .\objects\systick.d)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+I (.\Inc\systick.h)(0x6985DDB1)
+F (.\source\system_gd32f10x.c)(0x659E5388)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\system_gd32f10x.o --depend .\objects\system_gd32f10x.d)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\startup_gd32f10x_md.s)(0x659E5388)(--cpu Cortex-M3 --li --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 524" --pd "ARMCM3 SETA 1"--list .\listings\startup_gd32f10x_md.lst --xref -o .\objects\startup_gd32f10x_md.o --depend .\objects\startup_gd32f10x_md.d)
+F (.\source\gd32f10x_adc.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_adc.o --depend .\objects\gd32f10x_adc.d)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_bkp.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_bkp.o --depend .\objects\gd32f10x_bkp.d)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_can.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_can.o --depend .\objects\gd32f10x_can.d)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_crc.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_crc.o --depend .\objects\gd32f10x_crc.d)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_dac.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_dac.o --depend .\objects\gd32f10x_dac.d)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_dbg.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_dbg.o --depend .\objects\gd32f10x_dbg.d)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_dma.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_dma.o --depend .\objects\gd32f10x_dma.d)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_enet.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_enet.o --depend .\objects\gd32f10x_enet.d)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+F (.\source\gd32f10x_exmc.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_exmc.o --depend .\objects\gd32f10x_exmc.d)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_exti.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_exti.o --depend .\objects\gd32f10x_exti.d)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_fmc.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_fmc.o --depend .\objects\gd32f10x_fmc.d)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_fwdgt.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_fwdgt.o --depend .\objects\gd32f10x_fwdgt.d)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_gpio.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_gpio.o --depend .\objects\gd32f10x_gpio.d)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_i2c.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_i2c.o --depend .\objects\gd32f10x_i2c.d)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_misc.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_misc.o --depend .\objects\gd32f10x_misc.d)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_pmu.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_pmu.o --depend .\objects\gd32f10x_pmu.d)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_rcu.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_rcu.o --depend .\objects\gd32f10x_rcu.d)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_rtc.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_rtc.o --depend .\objects\gd32f10x_rtc.d)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_sdio.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_sdio.o --depend .\objects\gd32f10x_sdio.d)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_spi.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_spi.o --depend .\objects\gd32f10x_spi.d)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_timer.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_timer.o --depend .\objects\gd32f10x_timer.d)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_usart.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_usart.o --depend .\objects\gd32f10x_usart.d)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+F (.\source\gd32f10x_wwdgt.c)(0x6985DDAF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB --li -O3 --apcs=interwork --split_sections -I .\source -I .\Inc-I.\RTE\_Target_1-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3 -DGD32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\gd32f10x_wwdgt.o --depend .\objects\gd32f10x_wwdgt.d)
+I (.\Inc\gd32f10x_wwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x.h)(0x659E5388)
+I (.\Inc\core_cm3.h)(0x5B042377)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (.\Inc\core_cmInstr.h)(0x5B042377)
+I (.\Inc\core_cmFunc.h)(0x5B042377)
+I (.\Inc\system_gd32f10x.h)(0x659E5388)
+I (.\Inc\gd32f10x_libopt.h)(0x6985DDB1)
+I (.\Inc\gd32f10x_adc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_bkp.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_can.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_crc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dac.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dma.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_enet.h)(0x6985DDAF)
+I (D:\keil5\ARM\ARMCC\include\stdlib.h)(0x588B8344)
+I (.\Inc\gd32f10x_exmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_exti.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fmc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_gpio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_i2c.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_fwdgt.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_dbg.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_misc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_pmu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rcu.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_rtc.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_sdio.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_spi.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_timer.h)(0x6985DDAF)
+I (.\Inc\gd32f10x_usart.h)(0x6985DDAF)
+F (.\source\readme.txt)(0x6985DDD6)()
